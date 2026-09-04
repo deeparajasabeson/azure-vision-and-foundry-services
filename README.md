@@ -1,5 +1,3 @@
-# azurevisionservice
-Packages created to showcase all the image analysis features in Azure Custom Vision and Azure Computer Vision Services
 # azure-vision-and-foundry-services
 Packages created to showcase all the image analysis features in Azure Custom Vision, Azure Computer Vision, and Azure Foundry Service 
 
