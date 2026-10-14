@@ -1,3 +1,4 @@
+<img width="10505" height="3616" alt="diagram (6)" src="https://github.com/user-attachments/assets/1379a816-3056-4d5b-bb4d-7fb0dea7c306" />
 # azure-vision-and-foundry-services
 Packages created to showcase all the image analysis features in Azure Custom Vision, Azure Computer Vision, and Azure Foundry Service 
 
